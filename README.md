@@ -2,6 +2,8 @@
 
 # SignalFuse MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-hypeprinter007-stack-signalfuse-mcp-83aae82b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-hypeprinter007-stack-signalfuse-mcp-83aae82b)
+
 MCP server and REST API for crypto trading signals, sentiment analysis, macro regime classification, strategy arena, web search, and sandboxed code execution. Designed for AI agents, LLMs, and autonomous trading systems.
 
 - **Base URL:** `https://api.signalfuse.co`
